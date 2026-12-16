@@ -1,307 +1,80 @@
 %PDF-1.4
-%âãÏÓ
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
 <<
-/Producer (pypdf)
+/F1 2 0 R /F2 3 0 R /F3 4 0 R
 >>
 endobj
 2 0 obj
 <<
-/Type /Pages
-/Count 1
-/Kids [ 4 0 R ]
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
 >>
 endobj
 3 0 obj
 <<
-/Type /Catalog
-/Pages 2 0 R
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
 >>
 endobj
 4 0 obj
 <<
-/Contents 5 0 R
-/MediaBox [ 0 0 595.2 841.92 ]
-/Resources <<
-/Font <<
-/F1 6 0 R
-/F1-0 7 0 R
-/F2 8 0 R
-/F3 9 0 R
-/F4 10 0 R
->>
-/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
->>
-/Rotate 0
-/Trans <<
->>
-/Type /Page
-/Annots [ ]
-/Parent 2 0 R
+/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
 >>
 endobj
 5 0 obj
 <<
-/Length 7035
+/Contents 9 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
 >>
-stream
-q
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-BT /F2 16 Tf 19.2 TL ET
-0 0 0 rg
-BT 1 0 0 1 232.928 791.15 Tm (NITIN REPSWAL) Tj T* ET
-BT /F3 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 103.962 775.71 Tm (+91-8112215770  |  nitinrepswal11@gmail.com  |  linkedin.com/in/nitin-repswal) Tj T* ET
-BT /F2 14 Tf 16.8 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 751.29 Tm (PROFESSIONAL SUMMARY) Tj T* ET
-.173 .243 .314 rg
-n 30.984 748.54 533.47 .72 re f*
-BT /F3 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 732.03 Tm (Software Engineer focused on building scalable backend systems and AI-powered applications. Strong) Tj T* ET
-BT /F3 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 716.91 Tm (foundation in C++, Python, Data Structures & Algorithms, and machine learning, with hands-on experience) Tj T* ET
-BT /F3 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 701.76 Tm (developing intelligent software to solve real-world problems.) Tj T* ET
-BT /F2 14 Tf 16.8 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 675.9 Tm (EDUCATION) Tj T* ET
-.173 .243 .314 rg
-n 30.984 673.15 533.47 .72 re f*
-BT /F2 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 656.4 Tm (JECRC University) Tj T* ET
-BT 1 0 0 1 448.138 656.4 Tm (2023 - 2027 \(Expected\)) Tj T* ET
-BT /F2 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 637.44 Tm (Bachelor of Technology - Computer Science Engineering \(AI&ML - IBM\)) Tj T* ET
-BT 1 0 0 1 502.462 637.44 Tm (CGPA: ) Tj T* ET
-BT /F3 12 Tf 14.4 TL ET
-BT 1 0 0 1 543.454 637.44 Tm (8.62) Tj T* ET
-BT /F2 14 Tf 16.8 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 611.8 Tm (SKILLS) Tj T* ET
-.173 .243 .314 rg
-n 30.984 609.05 533.47 .72 re f*
-BT /F2 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 592.54 Tm (Programming Languages: ) Tj T* ET
-BT /F3 12 Tf 14.4 TL ET
-BT 1 0 0 1 169.728 592.54 Tm (C, C++, JavaScript) Tj T* ET
-BT /F2 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 575.74 Tm (Domains: ) Tj T* ET
-BT /F3 12 Tf 14.4 TL ET
-BT 1 0 0 1 84.732 575.74 Tm (Machine Learning, Backend Development, Data Structures & Algorithms \(DSA\)) Tj T* ET
-BT /F2 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 559.18 Tm (Technologies & Tools: ) Tj T* ET
-BT /F3 12 Tf 14.4 TL ET
-BT 1 0 0 1 150.072 559.18 Tm (Node.js, Express.js, MongoDB, HTML, CSS, Git, Postman, Streamlit) Tj T* ET
-BT /F2 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 542.35 Tm (Soft Skills: ) Tj T* ET
-BT /F3 12 Tf 14.4 TL ET
-BT 1 0 0 1 91.08 542.35 Tm (Problem Solving, Communication, Teamwork, Leadership, Adaptability) Tj T* ET
-BT /F2 14 Tf 16.8 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 516.73 Tm (INTERNSHIPS) Tj T* ET
-.173 .243 .314 rg
-n 30.984 513.74 533.47 .72 re f*
-BT /F2 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 496.99 Tm (Machine Learning Intern - Unified Mentor) Tj T* ET
-BT 1 0 0 1 465.106 496.99 Tm (Jun 2026 - Jul 2026) Tj T* ET
-BT /F4 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 481.39 Tm (Remote, India) Tj T* ET
-BT /F3 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 36 464.59 Tm (\177) Tj T* ET
-BT 1 0 0 1 48.3 464.59 Tm (Developed end-to-end machine learning solutions involving data preprocessing, feature engineering,) Tj T* ET
-BT /F3 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 48.3 449.21 Tm (model training, and evaluation.) Tj T* ET
-BT /F3 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 36 433.13 Tm (\177) Tj T* ET
-BT 1 0 0 1 48.3 433.13 Tm (Built predictive machine learning applications using Python, Scikit-learn, XGBoost, Streamlit, and SHAP.) Tj T* ET
-BT /F2 14 Tf 16.8 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 407.27 Tm (PROJECTS) Tj T* ET
-.173 .243 .314 rg
-n 30.984 404.52 533.47 .72 re f*
-BT /F2 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 387.77 Tm (Bank Customer Churn Prediction System) Tj T* ET
-BT 1 0 0 1 465.106 387.77 Tm (Jun 2026 - Jul 2026) Tj T* ET
-BT /F3 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 36 371.43 Tm (\177) Tj T* ET
-BT 1 0 0 1 48.3 371.43 Tm (Built an end-to-end machine learning application to predict customer churn using banking customer data.) Tj T* ET
-BT /F3 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 36 355.11 Tm (\177) Tj T* ET
-BT 1 0 0 1 48.3 355.11 Tm (Built an interactive Streamlit dashboard for churn prediction and customer risk analysis.) Tj T* ET
-BT /F3 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 36 339.03 Tm (\177) Tj T* ET
-BT 1 0 0 1 48.3 339.03 Tm (Tech Stack: Python, Pandas, NumPy, Scikit-learn, XGBoost, Streamlit, SHAP.) Tj T* ET
-BT /F3 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 36 322.95 Tm (\177) Tj T* ET
-BT 1 0 0 1 48.3 322.95 Tm (Applied data preprocessing, feature engineering, and model evaluation to improve churn prediction) Tj T* ET
-BT /F3 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 48.3 307.59 Tm (performance.) Tj T* ET
-BT /F2 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 287.64 Tm (CodeVise - AI-Powered Code Analysis Platform) Tj T* ET
-BT 1 0 0 1 457.798 287.64 Tm (Feb 2026 - May 2026) Tj T* ET
-BT /F3 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 36 271.32 Tm (\177) Tj T* ET
-BT 1 0 0 1 48.3 271.32 Tm (Built an AI-powered platform for code analysis, bug detection, and optimization.) Tj T* ET
-BT /F3 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 36 255 Tm (\177) Tj T* ET
-BT 1 0 0 1 48.3 255 Tm (Integrated Gemini AI to deliver contextual code explanations and debugging assistance.) Tj T* ET
-BT /F3 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 36 238.92 Tm (\177) Tj T* ET
-BT 1 0 0 1 48.3 238.92 Tm (Tech Stack: Node.js, Express.js, MongoDB, Gemini AI.) Tj T* ET
-BT /F3 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 36 222.84 Tm (\177) Tj T* ET
-BT 1 0 0 1 48.3 222.84 Tm (Designed RESTful APIs to process code submissions and deliver real-time AI-powered analysis results.) Tj T* ET
-BT /F2 14 Tf 16.8 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 196.96 Tm (EXTRACURRICULAR ACTIVITIES) Tj T* ET
-.173 .243 .314 rg
-n 30.984 194.21 533.47 .72 re f*
-BT /F3 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 177.7 Tm (Founder, Felo Esports - Esports tournament platform startup) Tj T* ET
-BT 1 0 0 1 540.454 177.7 Tm (2023) Tj T* ET
-BT /F3 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 160.42 Tm (Unity Game Developer - Built 2D and 3D games using Unity and C#) Tj T* ET
-BT 1 0 0 1 506.458 160.42 Tm (2023 - 2024) Tj T* ET
-BT /F3 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 143.14 Tm (Team Leader, Agribots \(JECRC HackQuest 7.0\) - Led a 6-member hackathon team) Tj T* ET
-BT 1 0 0 1 540.454 143.14 Tm (2024) Tj T* ET
-BT /F2 14 Tf 16.8 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 117.49 Tm (CERTIFICATIONS) Tj T* ET
-.173 .243 .314 rg
-n 30.984 114.74 533.47 .72 re f*
-BT /F3 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 98.23 Tm (Python Essentials 1 - Cisco Networking Academy & Python Institute) Tj T* ET
-BT 1 0 0 1 519.454 98.23 Tm (Feb 2026) Tj T* ET
-BT /F3 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 80.95 Tm (Introduction to Modern AI - Cisco Networking Academy) Tj T* ET
-BT 1 0 0 1 523.45 80.95 Tm (Jul 2026) Tj T* ET
-BT /F3 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 63.67 Tm (AI & Machine Learning \226 IBM) Tj T* ET
-BT 1 0 0 1 515.458 63.67 Tm (May 2026) Tj T* ET
-BT /F3 12 Tf 14.4 TL ET
-0 0 0 rg
-BT 1 0 0 1 32.4 46.63 Tm (Machine Learning Internship - Unified Mentor) Tj T* ET
-BT 1 0 0 1 523.45 46.63 Tm (Jul 2026) Tj T* ET
- 
-
-Q
-
-q
-0.0 0.0 595.2 841.92 re
-W
-n
-1 0 0 1 0 0 cm
-BT
-/F1-0 12 Tf
-14.4 TL
-ET
-1 1 1 rg
-n
-102 772.12 95 14 re
-f*
-Q
-
-
-endstream
 endobj
 6 0 obj
 <<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
+/PageMode /UseNone /Pages 8 0 R /Type /Catalog
 >>
 endobj
 7 0 obj
 <<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
+/Author (Nitin Repswal) /CreationDate (D:20261212131712+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261212131712+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Nitin Repswal - Resume) /Trapped /False
 >>
 endobj
 8 0 obj
 <<
-/BaseFont /Times-Bold
-/Encoding /WinAnsiEncoding
-/Name /F2
-/Subtype /Type1
-/Type /Font
+/Count 1 /Kids [ 5 0 R ] /Type /Pages
 >>
 endobj
 9 0 obj
 <<
-/BaseFont /Times-Roman
-/Encoding /WinAnsiEncoding
-/Name /F3
-/Subtype /Type1
-/Type /Font
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3201
 >>
-endobj
-10 0 obj
-<<
-/BaseFont /Times-Italic
-/Encoding /WinAnsiEncoding
-/Name /F4
-/Subtype /Type1
-/Type /Font
->>
+stream
+Gb!;f>>sQA(4PFJS>r^Vb3UBg9>8a$L(J%m#!,K,Za3[1,&C\pfQ'HETp_>k^Em6-+U1UNh+UmI"CbLpp[<Km0N_]`Y("DO^u5p_*b2tgQC!+BjM5d?e)eF7#IkZ9"N\QU(P;+2aMn_.q8)M)<qTFh#DYsflT&fM6<NC>p6Ygi&b4,IKHSl&dph3(f^_20@%"gg/6YMUE'BgGr\L/E"O$h]nt.Vi*Ah%CHp%2V.?3L8^QiD$#_H;+6YIW-n-Q6F_AH9.(hH'fNEh8r5;Ir/cQO>5(__L,hmWS8Gm8cL*rpn./gOZ#>FK!uY;E.>6ZJ7W%Eu>lAdK:9iEIqk<\KK%2qL[ib4^XSNebJP8S!+<kP9)so=bkVr@8slaK?LU:ggXPbg/Kn:D\rQ_qB8=Mbg7Kj7E;Z;EZ@]]CA#Si:[/gq^)Hk:C]ec7h/92+C][#/BD5hct$HrUX8FLS/ie$0VW'/#haIG0e0O2#D5U1Y=d%b/7Qmmb[;nu/f9dWUnDgt0VLe7=NkL!s"If#!TOIB^aY8H\6q"#<!k8++l%*d"]nYKC/bIH?WKkOF'b(n9=RMsis`rTBN<hCaV(8I<Q8OKGp*kuO[.dIRl0eh.^H@+N*pYMZ]$2"LA@CS.`?:Ep^h&D;]*h*i'ObL<\k9<.ppZuRY_.[G/LUpPr#+he["Ae`U^=YbaSsUF=hmJ=>RNh?aD<DWNjX,m%lIu:KYmGLN0\(EY7nYY"+b-oicX'0\NH+R`/@&aGQ3<eJOF#d^!OeP>#[8`!I+$W,ol#oPc^Xf<`_6VkXX"=9@b_BpL:AF:`bq0\A%G$e(kHPOUF)E7SZ=N*Q7V'#8WecrET:6>Y1-mZh2gOS`/E,q'n<W_LX;dqJ6"3]WhJ-c'_g<*\<DW3P_$AD<F-HSKkc1"Sjs+50G+)\@q[n<jguLdc^d4>:anCR0AIBjD3m?Wdd0nNdOD2KH_'g0Y6]GQg+'nJ04S$,n2AgJGVbV0oY]Hlgd[A6+bN%So=hZj-VqPPOti#`p#!#V8<(+22,Z0;k"XB@4XspO>]>fqON5(uat\@b^I8j7i0Sg%W]q(9+*TDN$`R+t[NOe1[(">FlhMA-eBkIibacl?dhE(U<$OrNsFZ85S5l]o5$A%GmI]eg9=eXIAujQhY6p]Ydtiq+AO:;`kf4h,;on#sUi=JbH"&')/*(6\0ZmgkCI>:(E1KkolQ4$-Q^*.BeNWs%dQH<]7N11TF*YP=n&<oN^G]Ij(+mXEjt=<7<ar47o%AO\dogZSJ01%I;D_a]>^'R8T;>eTYLhZTH.V&/O`So,dJ7(kqD0bCA1&rm:rE4/>(k&r-C`L'IZ(;l]]KF9Y`L0W`ucXgm[?[N-K[I(e1P<X.<jEoOG;BlS5SKZ1u7%nVS0]Y7sk6]u"XA.%2/4JVbYOEkK)E]l7ohN\mEQkrBX<"*3/-)5`tSfP(o1/7WLXC\0b-&[%j[[`q]/`&p;R/T"9Sk%89ag@*K"Hf%NkYC%ZfDi#0b5K1U`NL!FVs.SA3D8:p$!kVjfu81QfnB-;(\>?TbVV"[%K,\<m&p2/h88N=J%C>RHjA>AES+`pr?WGRZb4Y$#a%Y;I6&htO)4[UX]<Hn._?bXAC>,Wqpc&&AZ%+7hO3H=W5ri"fT\//T`d'3N-$d`NtEeM/0q;B96dP_pD6e66X2*Hj@hmf<D(ZCR(D"TH,Rd=(Oa4G:5H,E?I^6@-;A2`#p]^b<kGk_g#+43i9%8<@N"Aeg_rMeWi)Pf@:a64I@`<4&)m"XN=k9QN#A-qakGu<XB)iBX4od.V0^UF4AT$pTeHm9Pf58\SA2/mc7BL+qoKCWdn<Y;?G!UScR[*o^#0d[GEn'-G1on?BPj.p:-h4seO;c8;U'>;6R5abqrSdCVP36?^?s96\2DnHD+)(0:6n'<M&dE_'tasDffh]Q++-j@RhQ2+Pq,l[a#G!^Rr'GB@,4ebS!7gtC6"9)-c@U8*O?,V;L,_TCo?nHY3iso1p5N'KflgpZX*rL[eB)hNJZs81"N8gQN!UP+^phY2.7q7RcjU0L;'#pN!l?4(L>IjI[,=aAQ7.uC!WeB[d>9Zo3T!$[$6(eE)IBa`ch/-kQ92$Og:PV_b,-pDE,7.6V,qn(fZp#9NBYWm?Oo9RaYuZ7uW-R6ot#T^9=eVNm9OEY3hOVTi_aV2*@tgI7(u4*?.8I9rH-lS1D#(3_idh2WZtN23(/.#83+lQ'q&M0bX?([U-GBfuEQ:o!R5c\r\a[<<ebHaZY!X)$sC"N4jR=C6?:t[_8U8QIntE7M]@I6IY_@0@=)>g<BiOE&X!W\BGJG>D_27f^k2a^F*P4RP&s8p(3FfLR:%!=<V'LmFhN\m#/@`Z<k#l4Y1lUT;"VUV_rTCWI3&eJ.+:jTBh8e:cpCZ*/lS#?0iUONM"+C.e[qE.qDn\cdSBe#Wl=Zr&S+VdZQQlc]TX15]9)4N/)141^"IDm&#XR!TtOOU[b5gW47r5*,J_*nB(:'J6dgi_=eVli[\]fC/^jc#n?3O4c\"7&7u%3PqfX?KSgiiFllY<:,=k=.jgGEBPO+R>!51nT;=@S6:AO&Gdcclp\*;_3)J8]IPpEbJ5GS9aK]*4Skc0GbNLpcc\Hk/<:"lYY[<-[@b4dFi]28@YuCYWJF3&W)`s,X^[m3!IO)9*V`dAq%NH1mQEsHUq4317&B:#G2d*Q/Dg.g<h)SlL9D7C+V`>-S.`I(?+q!fAY*j5D(N@CdD'>s/@N<jMj`fi,V4JqF8on;'%XRkD>j)eg>i2m"FtGUR#^-FFn09*tqXOJ##q_(2N8'B^[(_jTS/D"pk4d"^)e%>.luaD"^N&-Od)0^dO2<!bD%E.MW@P]/^iA0X>sFdi!Ztk*lKG%pkh@<L2@;YWi%UNma%+VMl:COVN$lg4f4Z$rHQ[Fg,'P9S?bY\9TPu^Ah^T7/(;e^I*=nIF:P@hL;2U#uF$Cm"@&d7]eEVU8XN)[4I7HTPjq+_F$$9$:6-Z"IAt)e7.Wr:*[r7RpkSo:r8<=LP.qb@+B:E,743sLY?IqKZhpfc/qt6.,-V#O@BC4fCAqtB`XW,h_N[ir?8!)/h[G./C<9D$X++<@k9DHlO#SS1oqf$t9d+R:Ifc&E$`8*cZ&*_=bUU`[N.T=Bej;5df=ZS?A$&X3MjXe/S'!uqPC8c'$^8(5ka3n5<oo\p\gps&?:;<$HKDu#S(<.j~>endstream
 endobj
 xref
-0 11
+0 10
 0000000000 65535 f 
-0000000015 00000 n 
-0000000054 00000 n 
-0000000113 00000 n 
-0000000162 00000 n 
-0000000421 00000 n 
-0000007508 00000 n 
-0000007615 00000 n 
-0000007722 00000 n 
-0000007830 00000 n 
-0000007939 00000 n 
+0000000061 00000 n 
+0000000112 00000 n 
+0000000219 00000 n 
+0000000331 00000 n 
+0000000446 00000 n 
+0000000649 00000 n 
+0000000717 00000 n 
+0000001006 00000 n 
+0000001065 00000 n 
 trailer
 <<
-/Size 11
-/Root 3 0 R
-/Info 1 0 R
+/ID 
+[<d6db58e92482cb34decb6733429fa790><d6db58e92482cb34decb6733429fa790>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 7 0 R
+/Root 6 0 R
+/Size 10
 >>
 startxref
-8050
+4357
 %%EOF
